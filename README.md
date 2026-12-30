@@ -14,19 +14,20 @@ STOCKLOTKOREA / Premium Korea Export · General Trading Division · Trading sinc
 | --- | --- |
 | `index.html` | Single-page 1688-style catalog: sticky category tabs, 2-col (mobile) – 5-col (desktop) card grid, order-sheet modal (quantity tiers, stepper, live total, 📦 CIF any seaport note, PI generator, T/T bank block), warehouse-proof section (49 photos + 12 videos embedded), partner 10% link generator |
 | `order/<id>/index.html` | One share/SEO page per lot — redirects to `/?order=<id>` (keeps `?ref=` partner code); `og:title` and price line show the lot's actual tier / MOQ / CIF condition |
-| `photos/<id>/pNN.jpg` | Real lot photos (252 photos, max 1000 px) downloaded from premiumkr.com/assets |
+| `photos/<id>/pNN.jpg` | Real lot photos (302 photos — 252 from premiumkr.com/assets + 50 new 2026-12-30 women's bags chat photos, 100–800 px) |
 | `assets/wh-photo/*.jpg` + `*-card.jpg` | **All 49 warehouse & 40FT container-loading photos** (full-size for the lightbox + card thumbnails for the grid) from premiumkr.com/warehouse/ — in-page gallery, lightbox-compatible |
 | `assets/wh-video/*.mp4` + `*-poster.jpg` | **All 12 warehouse & container-loading videos** + posters — playable in the `#warehouse` section |
 | `assets/og-general.jpg` | Open Graph image (1200×630) |
 | `CNAME` | `general.premiumkr.com` |
 | `sitemap.xml`, `robots.txt` | Home + order URLs |
 
-## Tabs (12 lots · 252 photos · 0.20–20,000 USD)
+## Tabs (13 lots · 302 photos · 0.20–20,000 USD)
 
-All (12) · 👕 Non-Brand Apparel (9) · 🧺 Household & Living Goods (3) · 💵 45¢ Apparel Lots (4) · 🧒 Kids Apparel (2) · 👖 Denim · Jeans (1) · 🩲 Underwear (1) · 🤵 Men's Suits (1) · 🏠 Household Goods (1) · 🥃 Glassware (1) · 🌸 Sanitary Pads (1)
+All (13) · 👜 Bags & Totes (1) · 👕 Non-Brand Apparel (9) · 🧺 Household & Living Goods (3) · 💵 45¢ Apparel Lots (4) · 🧒 Kids Apparel (2) · 👖 Denim · Jeans (1) · 🩲 Underwear (1) · 🤵 Men's Suits (1) · 🏠 Household Goods (1) · 🥃 Glassware (1) · 🌸 Sanitary Pads (1)
 
-## The 12 lots (all values from live premiumkr.com)
+## The 13 lots
 
+- **Women's Non-Brand Handbags & Totes — 5,000 pcs Assorted Stocklot** (`womens-bags-5000`) — bags · MOQ 500 pcs · max 5,000 pcs · 500–999 pcs USD 3.00 · 1,000–1,999 pcs USD 2.70 · 2,000–4,999 pcs USD 2.50 · 5,000 pcs (Buy All) USD 2.20 /pc · 50 photos (2026-12-30)
 - **Mega Apparel Deal — Non-Brand Apparel Stocklot (1,000 – 100,000 pcs)** (`mega-apparel`) — apparel · MOQ 1,000 pcs · max 100,000 pcs · 1,000–49,999 pcs USD 1.50 · 50,000–99,999 pcs USD 0.80 · 100,000 pcs USD 0.45 /pc
 - **Korea Department Store Clearance — 600,000 pcs (6 × 40FT HC)** (`dept-clearance`) — apparel · MOQ 100,000 pcs · max 600,000 pcs · 100,000+ pcs USD 0.45 /pc
 - **Korean Men's, Women's & Kids' Clothing — 1,000 pcs Set** (`family-apparel-1000`) — apparel · MOQ 1,000 pcs · max 100,000 pcs · 1,000–49,999 pcs USD 1.50 · 50,000–99,999 pcs USD 0.80 · 100,000 pcs USD 0.45 /pc
