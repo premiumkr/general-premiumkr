@@ -14,19 +14,20 @@ STOCKLOTKOREA / Premium Korea Export · General Trading Division · Trading sinc
 | --- | --- |
 | `index.html` | Single-page 1688-style catalog: sticky category tabs, 2-col (mobile) – 5-col (desktop) card grid, order-sheet modal (quantity tiers, stepper, live total, 📦 CIF any seaport note, PI generator, T/T bank block), warehouse-proof section (49 photos + 12 videos embedded), partner 10% link generator |
 | `order/<id>/index.html` | One share/SEO page per lot — redirects to `/?order=<id>` (keeps `?ref=` partner code); `og:title` and price line show the lot's actual tier / MOQ / CIF condition |
-| `photos/<id>/pNN.jpg` | Real lot photos (375 photos — 252 from premiumkr.com/assets + 50 women's bags photos 2026-12-30 + 73 men's bulk photos 2026-12-31, up to 1000 px) |
+| `photos/<id>/pNN.jpg` | Real lot photos (420 photos — 252 from premiumkr.com/assets + 50 women's bags photos 2026-12-30 + 73 men's bulk photos 2026-12-31 + 45 unbranded sneakers photos 2027-01-02, up to 1000 px) |
 | `assets/wh-photo/*.jpg` + `*-card.jpg` | **All 49 warehouse & 40FT container-loading photos** (full-size for the lightbox + card thumbnails for the grid) from premiumkr.com/warehouse/ — in-page gallery, lightbox-compatible |
 | `assets/wh-video/*.mp4` + `*-poster.jpg` | **All 12 warehouse & container-loading videos** + posters — playable in the `#warehouse` section |
 | `assets/og-general.jpg` | Open Graph image (1200×630) |
 | `CNAME` | `general.premiumkr.com` |
 | `sitemap.xml`, `robots.txt` | Home + order URLs |
 
-## Tabs (16 lots · 375 photos · 0.20–20,000 USD)
+## Tabs (17 lots · 420 photos · 0.20–20,000 USD)
 
-All (16) · 👔 Men's Bulk Lots (3) · 👜 Bags & Totes (1) · 👕 Non-Brand Apparel (9) · 🧺 Household & Living Goods (3) · 💵 45¢ Apparel Lots (4) · 🧒 Kids Apparel (2) · 👖 Denim · Jeans (1) · 🩲 Underwear (1) · 🤵 Men's Suits (1) · 🏠 Household Goods (1) · 🥃 Glassware (1) · 🌸 Sanitary Pads (1)
+All (17) · 👟 Sneakers & Sports Shoes (1) · 👔 Men's Bulk Lots (3) · 👜 Bags & Totes (1) · 👕 Non-Brand Apparel (9) · 🧺 Household & Living Goods (3) · 💵 45¢ Apparel Lots (4) · 🧒 Kids Apparel (2) · 👖 Denim · Jeans (1) · 🩲 Underwear (1) · 🤵 Men's Suits (1) · 🏠 Household Goods (1) · 🥃 Glassware (1) · 🌸 Sanitary Pads (1)
 
-## The 16 lots
+## The 17 lots
 
+- **Unbranded Casual Sneakers & Sports Shoes — Bulk Lot** (`unbranded-sneakers-bulk`) — sneakers · MOQ 500 pairs · max 20,000 pairs · 500 pairs USD 3.50 · 1,000 pairs USD 3.00 · 5,000 pairs (20FT) USD 2.50 · 10,000+ pairs (40HQ) USD 2.20 /pair · 45 photos (2027-01-02)
 - **Men's Dress Shirts · Assorted Stocklot — 5,000 – 10,000 pcs** (`mens-dress-shirts-bulk`) — apparel · MOQ 5,000 pcs · max 10,000 pcs · 5,000 pcs USD 2.50 · 10,000 pcs USD 2.20 /pc · 32 photos (2026-12-31)
 - **Men's Polo Shirts · Assorted Stocklot — 1,000 – 10,000 pcs** (`mens-polo-bulk`) — apparel · MOQ 1,000 pcs · max 10,000 pcs · 1,000 pcs USD 2.90 · 5,000 pcs USD 2.40 · 10,000 pcs USD 2.10 /pc · 27 photos (2026-12-31)
 - **Men's Denim Jeans · Assorted Stocklot — 1,000 – 5,000 pcs** (`mens-jeans-bulk`) — apparel · MOQ 1,000 pcs · max 5,000 pcs · 1,000 pcs USD 3.90 · 5,000 pcs USD 3.40 /pc · 14 photos (2026-12-31)
